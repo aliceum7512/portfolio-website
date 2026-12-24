@@ -1,0 +1,866 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  color: white;
+  background: white;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.divider {
+  width: 100%; 
+  height: 2px; 
+  background-color: #ccc; 
+  margin: 20px 0;
+}
+
+/* Header Styles */
+.header {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: right;
+  padding: 20px 500px;
+  background-color: white;
+  border-bottom: 2px solid #ccc !important;
+  z-index: 10;
+}
+
+.photo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: -85px; 
+  margin-top: 75px; 
+  margin-left: 0;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+}
+
+.photo img {
+  max-width: 150%; 
+  height: auto; 
+  border-radius: 15px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.logo-image {
+  width: 50px; 
+  height: auto;
+  border-radius: 80%; 
+  margin-right: 10px;
+  margin-left: -475px;
+  margin-bottom: -10px;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 20px; 
+  align-items: center; 
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav a {
+  position: sticky;
+  color: black;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1rem;
+  margin-top: 8px;
+  font-family: 'Fira Code', monospace; 
+}
+
+.nav {
+  margin-top: 7px;
+  margin-bottom: 7px;
+  margin-left: 295px; 
+  display: flex; 
+  gap: 15px;
+}
+
+.nav a:hover {
+  color: black;
+}
+
+.nav a::after {
+  content: ""; 
+  position: absolute;
+  left: 0;
+  bottom: -3px; 
+  width: 0%; 
+  height: 3px; 
+  background-color: #dea5a4; 
+  transition: width 0.3s ease; 
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.section-divider {
+  height: 1px; 
+  background: #ccc;
+  margin: 40px 0; 
+  width: 80%; 
+  margin-left: auto; 
+  margin-right: auto;
+  box-sizing: border-box; 
+}
+
+.landing {
+  max-width: 1200px;
+  margin: 100px auto 0; 
+  padding: 20px;
+  display: flex;
+  gap: 5px; 
+}
+
+.intro {
+  flex: 2;
+  padding-left: 0px;
+  align-items: left;
+  margin-top: 60px;
+  margin-right: 250px;
+  margin-left: -150px;
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #ff477e;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.stats {
+  display: flex;
+  margin-right: 20px;
+  align-items: center;
+  gap: 2rem;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.stats h2 {
+  font-size: 2rem;
+  color: #61dafb;
+}
+
+.photo p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.photo-caption {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+  background-color: #dea5a4;
+  padding: 15px 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 150%; 
+  max-width: 1000px; 
+  margin-left: 0px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Education Section */
+.education-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+#education {
+  padding: 90px;
+  text-align: center; 
+}
+
+#education h1 {
+  font-size: 2rem;
+  margin-bottom: 20px; 
+  align-items: center
+}
+
+.education-page .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.content .item {
+  margin: 20px;
+  max-width: 900px; 
+  text-align: left; 
+  margin-left: -600px;
+}
+
+.education h1 {
+  display: inline-block; 
+  border-bottom: 5px solid #dea5a4; 
+  padding-bottom: 5px; 
+}
+
+.line {
+  width: 50%;
+  height: 2px;
+  background-color: #ccc;
+  margin: 10px auto;
+}
+
+.item {
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #dea5a4; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: flex-start; 
+  align-items: flex-start; 
+  max-width: 1000px;
+  max-height: 1000px;
+  margin: 0; 
+}
+
+.item-text {
+  text-align: left; 
+  flex-grow: 1; 
+}
+
+.item-image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: -120px;
+  flex: 1;
+}
+
+.item-image {
+  width: 125px;
+  height: 125px;
+  border-radius: 0%;
+  margin-left: 390px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 10px; 
+  margin-top: 10px; 
+  align-self: stretch; 
+}
+
+.tag {
+  padding: 6px 10px;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Experience Section */
+.experience-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#experience {
+  padding: 90px;
+  text-align: center; 
+}
+
+#experience h1 {
+  font-size: 2rem;
+  margin-bottom: 20px; 
+  align-items: center
+}
+
+.experience-page .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.experience h1 {
+  display: inline-block; 
+  border-bottom: 5px solid #dea5a4; 
+  padding-bottom: 5px; 
+}
+
+/* Skills Section */
+.skills-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#skills {
+  padding: 90px;
+  text-align: center; 
+}
+
+#skills h1 {
+  font-size: 2rem;
+  margin-bottom: 20px; 
+  align-items: center
+}
+
+.skills-page .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.skills h1 {
+  display: inline-block; 
+  border-bottom: 5px solid #dea5a4; 
+  padding-bottom: 5px; 
+}
+
+/* Hobbies Section */
+.hobbies-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#hobbies {
+  padding: 90px;
+  text-align: center; 
+}
+
+#hobbies h1 {
+  font-size: 2rem;
+  margin-bottom: 20px; 
+  align-items: center
+}
+
+.hobbies-page .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.hobbies h1 {
+  display: inline-block; 
+  border-bottom: 5px solid #dea5a4; 
+  padding-bottom: 5px; 
+}
+
+/* Projects Section */
+.projects-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#projects {
+  padding: 90px;
+  text-align: center; 
+}
+
+#projects h1 {
+  font-size: 2rem;
+  margin-bottom: 20px; 
+  align-items: center
+}
+
+.projects-page .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.projects h1 {
+  display: inline-block; 
+  border-bottom: 5px solid #dea5a4; 
+  padding-bottom: 5px; 
+}
+
+/* Carousel Container */
+.projects-page .carousel {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Individual Project Items */
+.project {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 3px solid #dea5a4; /* Bubble border color */
+  border-radius: 10px; /* Slightly rounded corners for the square bubble */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Shadow for a pop-out effect */
+  text-align: left;
+  margin: 10px; /* Adds spacing between slides */
+  min-height: 200px;
+}
+
+.project h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.project p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  text-align: left;
+}
+
+/* Slick Carousel Navigation Styles */
+/* General styling for both arrow buttons */
+.slick-prev, .slick-next {
+  background-color: #fff; /* White background */
+  border: 2px solid #ccc; /* Border color */
+  border-radius: 50%; /* Circular shape */
+  width: 40px; /* Adjust size */
+  height: 40px; /* Adjust size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  transition: all 0.3s ease; /* Smooth hover effect */
+}
+
+/* Styling for the arrow text (< and >) */
+.slick-prev span, .slick-next span {
+  font-size: 30px; /* Arrow size */
+  color: #333; /* Arrow color */
+}
+
+/* Hover effect */
+.slick-prev:hover, .slick-next:hover {
+  background-color: #f0f0f0; /* Slightly darker background on hover */
+  border-color: #333; /* Darker border on hover */
+}
+
+/* Position adjustments */
+.slick-prev {
+  left: -50px; /* Adjust as needed */
+  z-index: 1000; /* Ensure it stays above content */
+}
+
+.slick-next {
+  right: -50px; /* Adjust as needed */
+  z-index: 1000; /* Ensure it stays above content */
+}
+
+
+.slick-prev:before, .slick-next:before {
+  font-size: 20px;
+  color: black;
+}
+
+/* Slick Dots */
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #dea5a4;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) {
+  .projects-page .carousel {
+    max-width: 100%;
+  }
+
+  .project {
+    padding: 15px;
+    border-width: 2px; /* Slightly thinner border for small screens */
+    text-align: left;
+  }
+
+  .project h2 {
+    font-size: 1.2rem;
+  }
+
+  .project p {
+    font-size: 0.9rem;
+  }
+}
+
+/* .carousel {
+  max-width: 600px;
+  margin: 20px auto;
+  position: relative;
+} */
+
+.hobby-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hobby-card h2 {
+  font-size: 1.2rem;
+  color: #ff477e;
+  margin-bottom: 10px;
+}
+
+.hobby-card p {
+  font-size: 0.9rem;
+  color: #d3d3d3;
+}
+
+
+/* Slick Carousel Navigation Styles */
+.slick-prev, .slick-next {
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background for visibility */
+  border-radius: 50%; /* Circular shape for the arrow buttons */
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10; /* Ensure the arrows are above other elements */
+  position: absolute;
+}
+
+.slick-prev:hover, .slick-next:hover {
+  background-color: rgba(0, 0, 0, 0.7); /* Darker background on hover */
+}
+
+.slick-prev:before, .slick-next:before {
+  content: '←'; /* For the left arrow */
+}
+
+.slick-next:before {
+  content: '→'; /* For the right arrow */
+}
+
+.slick-prev:before, .slick-next:before {
+  font-size: 20px;
+  color: white; /* White color for visibility */
+}
+
+.slick-prev:before, .slick-next:before {
+  font-size: 20px; /* Font size for the arrow icon */
+  color: black; /* White color for the arrow icon */
+}
+
+/* Positioning */
+.slick-prev {
+  left: -60px; /* Adjust positioning for the left arrow */
+}
+
+.slick-next {
+  right: -60px; /* Adjust positioning for the right arrow */
+}
+
+/* Ensuring Arrows Are Not Hidden */
+.slick-prev, .slick-next {
+  opacity: 1 !important; /* Force arrows to be visible */
+  visibility: visible !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Fira Code', monospace;
+  color: black;
+  background-color: white; 
+}
+
+.landing {
+  max-width: 900px; 
+  margin: 0 auto; 
+  padding: 60px 20px; 
+  text-align: left; 
+}
+
+.intro-text {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.large-heading {
+  font-size: 4rem; 
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.start-browsing {
+  font-size: 18px;
+  margin-top: 23px;
+  color: black;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  z-index: 5;
+  transition: color 0.3s ease;
+}
+
+.start-browsing .text {
+  display: inline-block;
+  position: relative; 
+}
+
+.start-browsing .arrow {
+  margin-left: 8px;
+  font-size: 20px; 
+  display: inline-block;
+  transform: rotate(-45deg); 
+  transition: transform 0.3s ease;
+}
+
+.start-browsing .text::after {
+  content: '';
+  position: absolute;
+  padding-bottom: 3px;
+  top: 25px;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  /* background-color: #869f77;  */
+  background-color: #dea5a4;
+  transition: width 0.3s ease; 
+}
+
+.start-browsing:hover {
+  color: black; 
+}
+
+.start-browsing:hover .arrow {
+  transform: translateX(4px) rotate(0deg); 
+}
+
+.start-browsing:hover .text::after {
+  width: 100%;
+}
+
+.period {
+  color: #888;
+}
+
+.tagline {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.coursework {
+  font-size: 1rem;
+  line-height: 1;
+  color: black;
+  text-decoration: underline;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between; 
+  gap: 20px; 
+}
+
+.stat {
+  text-align: center; 
+}
+
+.stat h2 {
+  font-size: 2rem;
+  /* color: #c08483;  */
+  color: #dea5a4;
+  margin-bottom: 5px;
+}
+
+.stat p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #666;
+}
+
+/* Carousel Container */
+.projects-page .carousel {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Individual Project Items */
+.project {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.project h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.project p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Slick Carousel Navigation Styles */
+.slick-prev, .slick-next {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  z-index: 10;
+}
+
+.slick-prev:hover, .slick-next:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.slick-prev:before {
+  content: '←'; 
+}
+
+.slick-next:before {
+  color: black;
+}
+
+/* Slick Dots */
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #dea5a4;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) {
+  .projects-page .carousel {
+    max-width: 100%;
+  }
+
+  .project {
+    padding: 15px;
+  }
+
+  .project h2 {
+    font-size: 1.2rem;
+  }
+
+  .project p {
+    font-size: 0.9rem;
+  }
+}
+
+.movable-image img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: move;
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;
+  width: 600px; /* Adjust to match your background image */
+  height: 400px; /* Adjust to match your background image */
+}
+
+.movable-image {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  cursor: grab;
+}
+
+.slick-prev,
+.slick-next {
+  background: none;       
+  border: none;           
+  border-radius: 0;       
+  width: auto;            
+  height: auto;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slick-prev::before,
+.slick-next::before {
+  content: none;
+}
+
+/* Header Styles */
+.header {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: right;
+  padding: 20px 500px;
+  background-color: white;
+  border-bottom: 2.2px solid #ccc !important;
+  z-index: 10;
+}
