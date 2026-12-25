@@ -54,7 +54,7 @@ html {
   max-width: 150%; 
   height: auto; 
   border-radius: 15px; 
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(0, 0, 0, 0.06); 
 }
 
 .logo-image {
@@ -64,6 +64,7 @@ html {
   margin-right: 10px;
   margin-left: -475px;
   margin-bottom: -10px;
+  filter: hue-rotate(-10deg) saturate(3.4) brightness(0.82);
 }
 
 .content-wrapper {
@@ -81,10 +82,10 @@ html {
   position: sticky;
   color: black;
   text-decoration: none;
-  margin: 0 15px;
+  margin: 0 9px;
   font-size: 1rem;
   margin-top: 8px;
-  font-family: 'Fira Code', monospace; 
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; 
 }
 
 .nav {
@@ -110,7 +111,8 @@ html {
   transition: width 0.3s ease; 
 }
 
-.nav a:hover::after {
+.nav a:hover::after,
+.nav a.active::after {
   width: 100%;
 }
 
@@ -611,7 +613,7 @@ h1 {
 }
 
 body {
-  font-family: 'Fira Code', monospace;
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
   color: black;
   background-color: white; 
 }
@@ -639,7 +641,7 @@ body {
 .start-browsing {
   font-size: 18px;
   margin-top: 23px;
-  color: black;
+  color: #444;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -725,14 +727,14 @@ body {
 .stat h2 {
   font-size: 2rem;
   /* color: #c08483;  */
-  color: #dea5a4;
+  color: #d79796;
   margin-bottom: 5px;
 }
 
 .stat p {
   font-size: 0.9rem;
   line-height: 1.4;
-  color: #666;
+  color: #444;
 }
 
 /* Carousel Container */
@@ -863,4 +865,492 @@ body {
   background-color: white;
   border-bottom: 2.2px solid #ccc !important;
   z-index: 10;
+}
+
+/* Footer */
+.site-footer {
+  margin: -85px auto 0;
+  max-width: 1150px;
+  padding: 24px 0 32px;
+  text-align: center;
+}
+.site-footer p {
+  margin: 0;
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* Hobbies carousel (3 cards at a time) */
+.hobby-carousel {
+  max-width: 1044px;
+  margin: 40px auto 0;
+  position: relative;
+}
+.hobby-slide {
+  padding: 10px 0 16px;
+}
+.hobby-carousel .hobby-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1.5px solid #dea5a4;
+  background-color: #ffffff;
+  color: #c98584;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.hobby-carousel .hobby-arrow:hover,
+.hobby-carousel .hobby-arrow:focus-visible {
+  background-color: #dea5a4;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(222, 165, 164, 0.45);
+  outline: none;
+}
+/* Keep the arrow visible after a click (slick's theme blanks :focus) */
+.hobby-carousel .hobby-arrow:focus,
+.hobby-carousel .hobby-arrow:active {
+  background-color: #ffffff;
+  color: #c98584;
+  outline: none;
+}
+.hobby-carousel .hobby-arrow:hover,
+.hobby-carousel .hobby-arrow:focus-visible,
+.hobby-carousel .hobby-arrow:hover:focus {
+  background-color: #dea5a4;
+  color: #ffffff;
+}
+.hobby-carousel .hobby-arrow:before { content: none; }
+.hobby-carousel .slick-prev { left: -70px; }
+.hobby-carousel .slick-next { right: -70px; }
+.hobby-carousel .slick-dots li button:before { font-size: 10px; color: #d9d9d9; opacity: 1; }
+.hobby-carousel .slick-dots li.slick-active button:before { color: #dea5a4; opacity: 1; }
+
+/* Projects grid with flip cards */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 360px);
+  gap: 28px;
+  justify-content: center;
+  margin: 30px auto 0;
+}
+.flip-card {
+  aspect-ratio: 1 / 1;
+  perspective: 1200px;
+  cursor: pointer;
+  outline: none;
+}
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+.flip-card.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+.flip-face {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 3px solid #dea5a4;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.flip-card:hover .flip-face,
+.flip-card:focus-visible .flip-face {
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.22);
+}
+.flip-front {
+  align-items: center;
+  text-align: center;
+}
+.flip-front img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 10px;
+  flex: none;
+}
+.flip-front h2 {
+  font-size: 1.05rem;
+  margin: 14px 0 10px;
+  line-height: 1.35;
+}
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+.project-tag {
+  background-color: #f2f2f2;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  color: #333;
+}
+.flip-hint {
+  margin: auto 0 0;
+  padding-top: 8px;
+  font-size: 0.75rem;
+  color: #999;
+}
+.flip-back {
+  padding: 16px 18px;
+  transform: rotateY(180deg);
+  text-align: left;
+  overflow-y: auto;
+}
+.flip-back h3 {
+  font-size: 0.95rem;
+  margin: 0 0 8px;
+  text-align: center;
+}
+.flip-back ul {
+  margin: 0;
+  padding-left: 16px;
+}
+.flip-back li {
+  font-size: 0.7rem;
+  line-height: 1.35;
+  margin-bottom: 4px;
+  color: #444;
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner { transition: none; }
+}
+@media screen and (max-width: 1100px) {
+  .project-grid { grid-template-columns: repeat(2, 360px); }
+}
+@media screen and (max-width: 720px) {
+  .project-grid { grid-template-columns: 320px; }
+}
+
+/* Quote next to the hydrangea logo */
+.header-quote {
+  position: absolute;
+  left: 91px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  font-family: 'Pinyon Script', cursive;
+  font-weight: 400;
+  font-size: 1.18rem;
+  color: #a86463;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.quote-credit {
+  margin-left: 6px;
+  font-size: 0.85em;
+}
+/* Hide the quote when the menu would run into it */
+@media screen and (max-width: 1400px) {
+  .header-quote { display: none; }
+}
+
+/* Background sakura petals */
+#sakura {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Skills honeycombs on either side of the ML chart */
+.honeycomb-wrap {
+  position: absolute;
+  top: calc(50% + 14px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.honeycomb-left { left: calc(50% - 463.73px); transform: translate(-50%, -50%); }
+.honeycomb-right { left: calc(50% + 463.73px); transform: translate(-50%, -50%); }
+/* Center each title over its top two hexagons */
+.honeycomb-left .honeycomb-title { position: relative; left: 44.6px; }
+.honeycomb-right .honeycomb-title { position: relative; left: -44.6px; }
+.honeycomb-title {
+  display: inline-block;
+  background-color: #f0f0f0;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 14px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+}
+.honeycomb {
+  width: 274.53px;
+  height: auto;
+  overflow: visible;
+}
+.honeycomb .hex polygon {
+  fill: #ffffff;
+  stroke: #dea5a4;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: fill 0.2s ease;
+}
+.honeycomb .hex text {
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  font-size: 10.5px;
+  fill: #333;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  pointer-events: none;
+}
+.honeycomb .hex:hover polygon {
+  fill: #fbe9e9;
+}
+/* On narrower screens, stack the honeycombs under the chart instead of beside it */
+@media screen and (max-width: 1250px) {
+  .honeycomb-wrap { position: static; transform: none; margin-top: 20px; }
+}
+
+
+/* Experience: keep the zigzag of cards centered at any zoom level / window width */
+.exp-track {
+  position: relative;
+  width: 1260px;
+  margin-left: calc(50% - 653px);
+}
+
+/* Top bar: span the full window; logo + quote on the left, menu on the right */
+.header {
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 25px;
+  box-sizing: border-box;
+  z-index: 2000; /* always above page content (carousel arrows, flip cards, etc.) */
+}
+.header .logo-image { margin-left: 0; }
+.header .nav { margin-left: 0; }
+
+/* Slightly tighter space between each section heading and its first item */
+#experience > section.experience, #projects > section.projects {
+  padding-bottom: 16px;
+}
+#education > section.education > div:first-of-type,
+#skills > section.experience > div:first-of-type { margin-top: 26px !important; }
+.hobby-carousel { margin-top: 16px; }
+
+/* Middle and bottom rows: vertically center the logo, title and tags in the card */
+.centered-front img { margin-top: auto; }
+.centered-front .project-tags { margin-bottom: auto; padding-bottom: 15px; }
+.centered-front .flip-hint { margin-top: 0; }
+/* Cards with taller content (DoseWise, CosmoCat) match their row's logo height */
+.centered-front.match-logo img { margin-top: 29px; }
+
+/* Project cards act like buttons: pointer cursor everywhere, no text-selection caret */
+.flip-card,
+.flip-card * {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.flip-card:focus { outline: none; }
+.flip-card:focus-visible .flip-face { outline: 2px solid #dea5a4; outline-offset: 3px; }
+
+/* "View on GitHub" link at the bottom of a card's back */
+.repo-link {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1.5px solid #dea5a4;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  color: #a86463;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.repo-link:hover,
+.repo-link:focus-visible {
+  background-color: #dea5a4;
+  color: #ffffff;
+  outline: none;
+}
+
+/* Center the title + text on the back of every card (above the GitHub link, if any) */
+.flip-back h3 { margin-top: auto; }
+.flip-back ul { margin-bottom: auto; }
+/* Nudge the back content slightly below exact center (the GitHub button stays put) */
+.flip-back > h3, .flip-back > ul, .flip-back > p { position: relative; top: 6px; }
+/* Backs whose centered title would drift (DoseWise, BluBop, CosmoCat, GigaCity): title at the shared 50px height */
+.flip-back.match-back h3 { margin-top: 25px; }
+/* Placeholder GitHub button (no repo yet): same look, muted, not clickable */
+.repo-link-placeholder,
+.repo-link-placeholder:hover {
+  opacity: 0.45;
+  background-color: transparent;
+  color: #a86463;
+  cursor: default;
+}
+.flip-card .repo-link-placeholder { cursor: pointer; }
+/* Top-row backs (SplitMoE, GigaCity, HubTrace) have long text: start a little higher so a GitHub button fits */
+.flip-back.match-back.tall-back h3 { margin-top: 5px; }
+
+/* Contact section (last section) */
+#contact {
+  padding: 90px;
+  text-align: center;
+}
+.contact-page section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.contact h1 {
+  font-size: 2rem;
+  display: inline-block;
+  border-bottom: 5px solid #dea5a4;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+.contact-lead {
+  margin: 26px auto 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 46px;
+  margin-bottom: 5px;
+}
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1.5px solid #dea5a4;
+  border-radius: 999px;
+  font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  font-size: 0.9rem;
+  color: #a86463;
+  text-decoration: none;
+  background-color: #ffffff;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.contact-link:hover,
+.contact-link:focus-visible {
+  background-color: #dea5a4;
+  color: #ffffff;
+  outline: none;
+}
+.contact-link-placeholder,
+.contact-link-placeholder:hover {
+  opacity: 0.45;
+  background-color: #ffffff;
+  color: #a86463;
+  cursor: default;
+}
+
+/* Every clickable thing (links, buttons, carousel arrows/dots, cards): hand cursor, no text caret or highlight */
+a, a *,
+button, button *,
+[role="button"], [role="button"] *,
+.slick-dots li, .slick-dots li * {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* Disabled placeholder buttons: plain arrow cursor, still no caret */
+.contact-link-placeholder, .contact-link-placeholder *,
+.repo-link-placeholder, .repo-link-placeholder * {
+  user-select: none;
+  -webkit-user-select: none;
+}
+.contact-link-placeholder, .contact-link-placeholder * { cursor: default; }
+
+/* Keep the menu 40px from the right edge after tightening the spacing between items */
+.nav a:last-child { margin-right: 15px; }
+
+/* Email button: fixed label width so "Email" -> "Copied!" doesn't shift the row */
+.copy-email .contact-label {
+  display: inline-block;
+  min-width: 7ch;
+  text-align: center;
+}
+.copy-email.copied {
+  background-color: #dea5a4;
+  color: #ffffff;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Email button: speech-bubble tooltip with the address, shown on hover / keyboard focus */
+.copy-email { position: relative; }
+.email-bubble {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  padding: 7px 12px;
+  background-color: #ffffff;
+  border: 1.5px solid #dea5a4;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  color: #444;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+}
+/* little pointer under the bubble */
+.email-bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  border-right: 1.5px solid #dea5a4;
+  border-bottom: 1.5px solid #dea5a4;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.copy-email:hover .email-bubble,
+.copy-email:focus-visible .email-bubble {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
 }

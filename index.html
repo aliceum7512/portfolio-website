@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alice Um</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap">
   <link rel="stylesheet" href="./css/index.css">
 
   <!-- Include Slick Carousel Styles -->
@@ -11,17 +14,20 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
 </head>
 <body>
+  <canvas id="sakura" aria-hidden="true"></canvas>
   <header class="header">
     <a href="#home" class="logo">
       <img src="logo_image.png" alt="Logo" class="logo-image">
     </a>
+    <p class="header-quote">&ldquo;How we spend our days is, of course, how we spend our lives.&rdquo; <span class="quote-credit">&mdash; Annie Dillard</span></p>
     <nav class="nav">
       <a href="#home">HOME</a>
       <a href="#education">EDUCATION</a>
       <a href="#experience">EXPERIENCE</a>
-      <a href="#skills">SKILLS</a>
       <a href="#projects">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
       <a href="#hobbies">HOBBIES</a>
+      <a href="#contact">CONTACT</a>
     </nav>
   </header>
 
@@ -29,14 +35,14 @@
   <main id="home" class="landing">
     <div class="intro">
       <p class="intro-text" style="font-size: 16px;">Hi, my name is</p>
-      <h1 class="large-heading">Alice Taehee Um.</h1>
+      <h1 class="large-heading">Alice Um.</h1>
       <h2 class="tagline">I'm driven by computer science, research, and innovation.</h2>
       <p class="description" style="font-size: 16px; margin-bottom: 15px">
-        "I am a senior at Cornell University, focusing on machine learning, electrical and computer engineering, data science, and computational biology with AI, and plan to pursue a Master's in Computer Science. I am currently conducting research with Professor Shaila Musharoff and working on a thesis and publication to be completed in the next six months."
+        "I'm a master's student in Computer Science at Cornell University, focusing on machine learning systems and making large language models run faster. I've done research in LLM serving with Professor H. Oliver Gao and in computational biology with Professor Shaila Musharoff. I also double majored in Computer Science and Electrical and Computer Engineering at Cornell, and I'm looking for software engineering roles starting in 2027."
       </p>
       <div class="stats">
         <div class="stat">
-          <h2>4+</h2>
+          <h2>5+</h2>
           <p>Years of Experience<br> in Computer Science</p>
         </div>
         <div class="stat">
@@ -44,8 +50,8 @@
           <p>Projects<br> Completed</p>
         </div>
         <div class="stat">
-          <h2>2+</h2>
-          <p>Years of Experience<br> in Computational Biology</p>
+          <h2>4+</h2>
+          <p>Years of ML/AI Research<br> &amp; Projects</p>
         </div>
       </div>
       <a href="#education" class="start-browsing">
@@ -54,33 +60,59 @@
       </a>
     </div>
     <div class="photo">
-      <img src="quebec.jpg" alt="Alice" width="800" height="auto">
+      <img src="treman_state_park.jpg" alt="Alice" width="800" height="auto">
       <p class="photo-caption">
-        Had the sweetest escape to Québec City, where warm lights and winter charm made it feel like a real K drama. Even got my own tiny Goblin Guardian moment. ✨
+        The prettiest escape to Treman State Park, where the gorge trails and waterfalls felt straight out of a fantasy movie. 🌿
       </p>
     </div>
   </main>
   
-  <div class="section-divider" style = "height: 2px; margin-top: 0px; margin-bottom: -80px"></div>
+  <div class="section-divider" style = "height: 2px; margin-top: 11px; margin-bottom: -80px"></div>
 
   <!-- Education Section -->
   <section id="education" class="education-page">
     <section class="education">
       <h1>Education</h1>
+      <div style="display: flex; justify-content: center; margin-top: 50px">
+        <div class="item" style="width: 560px; height: 320px">
+          <div class="item-header">
+            <div class="item-text">
+              <h2>M.Eng. in Computer Science</h2>
+              <p>Cornell University</p>
+              <p><strong>Expected Graduation Date:</strong> May 2027</p>
+              <p class="coursework" style="margin-top:43px">
+                <strong>Core Coursework:</strong>
+              </p>
+            </div>
+            <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
+              <img src="cornell.png" alt="University Logo" class="item-image" style="position: relative; top: -8px;">
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">Systems for Large-Scale ML</span>
+            <span class="tag">Memory-Centric AI Computing</span>
+            <span class="tag">Applications of Parallel Computers</span>
+            <span class="tag">AI and Leadership</span>
+            <span class="tag">Software Testing</span>
+            <span class="tag">The Structure of Information Networks</span>
+            <span class="tag">Human-AI Interaction Design Research</span>
+            <span class="tag">Qualitative User Research</span>
+          </div>
+        </div>
+      </div>
       <div class="content">
         <div class="item" style = "margin-left: -585px; width: 560px; height: 320px; margin-top: 30px">
           <div class="item-header">
             <div class="item-text">
               <h2>B.S. in Computer Science</h2>
               <p>Cornell University</p>
-              <p><strong>Expected Graduation Date:</strong></p>
-              <p>Dec 2025</p>
-              <p class="coursework" style="margin-top:20px">
+              <p><strong>Graduation Date:</strong> Dec 2025</p>
+              <p class="coursework" style="margin-top:43px">
                 <strong>Core Coursework:</strong>
               </p>
             </div>
             <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-              <img src="cornell.png" alt="University Logo" class="item-image">
+              <img src="computer_science_logo.png" alt="Computer Science Logo" class="item-image" style="position: relative; top: -8px;">
             </div>
           </div>
           <div class="tags">
@@ -97,15 +129,16 @@
         <div class="item" style="margin-left: 640px; margin-top: -339px; width: 560px; height: 320px">
           <div class="item-header">
             <div class="item-text">
-              <h2>Electrical and Computer</h2>
-              <h2>Engineering Minor</h2>
+              <h2>B.S. in Electrical and</h2>
+              <h2>Computer Engineering</h2>
               <p>Cornell University</p>
-              <p class="coursework" style="margin-top:24px">
+              <p><strong>Graduation Date:</strong> Dec 2025</p>
+              <p class="coursework" style="margin-top:10px">
                 <strong>Core Coursework:</strong>
               </p>
             </div>
             <div class="item-image-wrapper" style = "margin-right: -10px; margin-top: -115px">
-              <img src="ece.png" alt="University Logo" class="item-image">
+              <img src="ece.png" alt="University Logo" class="item-image" style="position: relative; top: -8px;">
             </div>
           </div>
           <div class="tags">
@@ -123,12 +156,12 @@
               <h2>Artificial Intelligence</h2>
               <h2>Minor</h2>
               <p>Cornell University</p>
-              <p class="coursework" style="margin-top:28px">
+              <p class="coursework" style="margin-top:34px">
                 <strong>Core Coursework:</strong>
               </p>
             </div>
             <div class="item-image-wrapper" style = "margin-right: -10px; margin-top: -120px">
-              <img src="ai.png" alt="University Logo" class="item-image">
+              <img src="ai.png" alt="University Logo" class="item-image" style="position: relative; top: -8px;">
             </div>
           </div>
           <div class="tags">
@@ -144,12 +177,12 @@
             <div class="item-text">
               <h2>Data Science Minor</h2>
               <p>Cornell University</p>
-              <p class="coursework" style="margin-top:55px">
+              <p class="coursework" style="margin-top:62px">
                 <strong>Core Coursework:</strong>
               </p>
             </div>
             <div class="item-image-wrapper">
-              <img src="ds.png" alt="University Logo" class="item-image" style = >
+              <img src="ds.png" alt="University Logo" class="item-image" style="position: relative; top: -8px;">
             </div>
           </div>
           <div class="tags">
@@ -174,26 +207,64 @@
     <section class="experience">
       <h1>Experience</h1>
     </section>
-    <div class="item" style="display: flex; flex-direction: column; justify-content: center; align-items: center; margin-left: 70px; margin-bottom: 50px; width: 700px; height: 200px;">
-      <!-- Left Section: Experience Name -->
-      <div class="item-text" style="margin-top: 10px; margin-left: -400px">
-        <h3 style="margin: 0;">AI Software Engineer</h3>
-        <p style="margin: 0;">Medical AI</p>
+    <div class="exp-track">
+    <div class = item style = "position: relative; margin-left: 70px; margin-top: 10px; margin-bottom: 50px; width: 700px; height: 200px">
+      <!-- Header: title (left) and date/location (right) -->
+      <div style="display: flex; justify-content: space-between; align-self: stretch; margin-top: 10px; padding: 0 10px;">
+        <div class="item-text" style="text-align: left;">
+          <h3 style="margin: 0;">Software Development Engineer Intern</h3>
+          <p style="margin: 0;">IBM</p>
+        </div>
+        <div class="item-date-location" style="text-align: right;">
+          <p style="margin: 0;"><strong>May 2026 – Aug 2026</strong></p>
+          <p style="margin: 0;">San Jose, California</p>
+        </div>
       </div>
-      <!-- Right Section: Date and Location -->
-      <div class="item-date-location" style="text-align: right; margin-top: -150px; margin-bottom: 10px;margin-left: 450px">
-        <p style="margin: 0;"><strong>Jan 2025 – Jul 2025</strong></p>
-        <p style="margin: 0;">Seoul, South Korea</p>
-      </div>
-      <div class="movable-image" style = "margin-left: 800px; margin-top: 565px; width: 800px; height: 500px">
-        <img src="ekg_ai3.png" alt="University Logo" class="item-image" style = "width: 200px; height: 179px; border-radius: 15px; margin-left: 365px; margin-top: -120px; box-shadow: none">
-      </div>
+      <!-- Image beside the card -->
+      <img src="ibm_intern.png" alt="IBM internship" style = "position: absolute; top: 50%; transform: translateY(-50%); left: 831px; width: 200px; height: 200px; object-fit: contain;">
       <!-- Description Section -->
-      <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
-        <p style="margin: 0;">Developed deep learning models using PyTorch and TensorFlow to analyze physiological signals, including PPG and accelerometer data, for medical diagnostics. Led data cleaning, preprocessing, and feature engineering pipelines to optimize model performance and support AI-driven health solutions.
-        </p>
+      <div class="item-description" style="width: 100%; padding: 10px; margin-top: 10px; text-align: left;">
+        <p style="margin: 0;">Built COBOL-to-Python modernization workflows for IBM Bob, IBM's AI coding assistant, with automated pipelines to validate the translations. Also built a Bob-assisted tool that sorts company Box files into folders and enforces naming rules.</p>
       </div>
-    </div> 
+    </div>
+    <div class = item style = "position: relative; margin-left: 535px; margin-bottom: 50px; width: 700px; height: 200px">
+      <!-- Header: title (left) and date/location (right) -->
+      <div style="display: flex; justify-content: space-between; align-self: stretch; margin-top: 10px; padding: 0 10px;">
+        <div class="item-text" style="text-align: left;">
+          <h3 style="margin: 0;">Grad Foundations of Robotics TA</h3>
+          <p style="margin: 0;">Cornell Bowers CIS</p>
+        </div>
+        <div class="item-date-location" style="text-align: right;">
+          <p style="margin: 0;"><strong>Aug 2026 – Dec 2026</strong></p>
+          <p style="margin: 0;">Ithaca, New York</p>
+        </div>
+      </div>
+      <!-- Image beside the card -->
+      <img src="robotics_ta.png" alt="Robotics TA" style = "position: absolute; top: 50%; transform: translateY(-50%); left: -345px; width: 200px; height: 200px; object-fit: contain;">
+      <!-- Description Section -->
+      <div class="item-description" style="width: 100%; padding: 10px; margin-top: 10px; text-align: left;">
+        <p style="margin: 0;">Taught core robotics concepts in Foundations of Robotics (CS&nbsp;4750), including kinematics, state estimation, motion planning, and control. Guided students through theory exercises and robotics programming assignments.</p>
+      </div>
+    </div>
+    <div class = item style = "position: relative; margin-left: 70px; margin-bottom: 50px; width: 700px; height: 200px">
+      <!-- Header: title (left) and date/location (right) -->
+      <div style="display: flex; justify-content: space-between; align-self: stretch; margin-top: 10px; padding: 0 10px;">
+        <div class="item-text" style="text-align: left;">
+          <h3 style="margin: 0;">AI Software Engineer</h3>
+          <p style="margin: 0;">Medical AI</p>
+        </div>
+        <div class="item-date-location" style="text-align: right;">
+          <p style="margin: 0;"><strong>Jan 2025 – Jul 2025</strong></p>
+          <p style="margin: 0;">Seoul, South Korea</p>
+        </div>
+      </div>
+      <!-- Image beside the card -->
+      <img src="medical_ai_engineer.png" alt="Medical AI" style = "position: absolute; top: 50%; transform: translateY(-50%); left: 831px; width: 200px; height: 200px; object-fit: contain; border-radius: 15px;">
+      <!-- Description Section -->
+      <div class="item-description" style="width: 100%; padding: 10px; margin-top: 10px; text-align: left;">
+        <p style="margin: 0;">Built PyTorch and TensorFlow deep learning models that analyze physiological signals, including PPG and accelerometer data, for medical diagnostics. Led the data cleaning, preprocessing, and feature engineering pipelines to optimize model performance.</p>
+      </div>
+    </div>
     <div class="item" style="display: flex; flex-direction: column; justify-content: center; align-items: center; margin-left: 535px; margin-bottom: 50px; width: 700px; height: 200px;">
        <!-- Left Section: Experience Name -->
        <div class="item-text" style="margin-top: 10px; margin-left: -300px">
@@ -202,11 +273,11 @@
       </div>
       <!-- Right Section: Date and Location -->
       <div class="item-date-location" style="text-align: right; margin-top: -150px; margin-bottom: 10px;margin-left: 450px">
-        <p style="margin: 0;"><strong>May 2024 – Dec 2025</strong></p>
+        <p style="margin: 0;"><strong>May 2024 – Dec 2026</strong></p>
         <p style="margin: 0;">Ithaca, New York</p>
       </div>
       <div class="movable-image" style = "margin-left: 800px; margin-top: 565px; width: 800px; height: 500px; box-shadow: none;">
-        <img src="cg.png" alt="University Logo" class="item-image" style = "width: 200px; height: 179px; border-radius: 15px; margin-left: -1970px; margin-top: -120px">
+        <img src="cg.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; object-fit: contain; border-radius: 15px; margin-left: -1986px; margin-top: -133px; margin-bottom: -8px">
       </div>
       <!-- Description Section -->
       <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
@@ -222,11 +293,11 @@
       </div>
       <!-- Right Section: Date and Location -->
       <div class="item-date-location" style="text-align: right; margin-top: -150px; margin-bottom: 10px;margin-left: 470px">
-        <p style="margin: 0;"><strong>Oct 2024 – Present</strong></p>
+        <p style="margin: 0;"><strong>Oct 2024 – Oct 2026</strong></p>
         <p style="margin: 0;">Ithaca, New York</p>
       </div>
       <div class="movable-image" style = "margin-left: 325px; margin-top: 115px; width: 800px; height: 500px">
-        <img src="compbio.png" alt="University Logo" class="item-image" style = "width: 200px; height: 179px; border-radius: 15px; margin-left: 365px; margin-top: -120px; box-shadow: none">
+        <img src="compbio.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; object-fit: contain; border-radius: 15px; margin-left: 372px; margin-top: -137px; margin-bottom: -4px; box-shadow: none">
       </div>
       <!-- Description Section -->
       <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
@@ -246,7 +317,7 @@
         <p style="margin: 0;">Ithaca, New York</p>
       </div>
       <div class="movable-image" style = "margin-left: -850px; margin-top: 110px; width: 800px; height: 500px">
-        <img src="compvision.png" alt="University Logo" class="item-image" style = "width: 400px; height: 179px; border-radius: 15px; margin-left: 365px; margin-top: -120px; box-shadow: none">
+        <img src="compvision_icon.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; object-fit: contain; border-radius: 15px; margin-left: 369px; margin-top: -132px; margin-bottom: -9px; box-shadow: none">
       </div>
       <!-- Description Section -->
       <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
@@ -262,11 +333,11 @@
       </div>
       <!-- Right Section: Date and Location -->
       <div class="item-date-location" style="text-align: right; margin-top: -150px; margin-bottom: 10px;margin-left: 460px">
-        <p style="margin: 0;"><strong>Aug 2023 – Present</strong></p>
+        <p style="margin: 0;"><strong>Aug 2023 – May 2025</strong></p>
         <p style="margin: 0;">Ithaca, New York</p>
       </div>
       <div class="movable-image" style = "margin-left: 330px; margin-top: 105px; width: 800px; height: 500px">
-        <img src="cr.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; border-radius: 15px; margin-left: 365px; margin-top: -120px; box-shadow: none">
+        <img src="cr.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; object-fit: contain; border-radius: 15px; margin-left: 361px; margin-top: -127px; margin-bottom: 7px; box-shadow: none">
       </div>
       <!-- Description Section -->
       <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
@@ -282,11 +353,11 @@
       </div>
       <!-- Right Section: Date and Location -->
       <div class="item-date-location" style="text-align: right; margin-top: -150px; margin-bottom: 10px;margin-left: 460px">
-        <p style="margin: 0;"><strong>Feb 2022 – Present</strong></p>
+        <p style="margin: 0;"><strong>Feb 2022 – May 2025</strong></p>
         <p style="margin: 0;">Ithaca, New York</p>
       </div>
       <div class="movable-image" style = "margin-left: -850px; margin-top: 95px; width: 800px; height: 500px">
-        <img src="mle.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; border-radius: 15px; margin-left: 365px; margin-top: -120px; box-shadow: none">
+        <img src="mle.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; object-fit: contain; border-radius: 15px; margin-left: 369px; margin-top: -117px; margin-bottom: -3px; box-shadow: none">
       </div>
       <!-- Description Section -->
       <div class="item-description" style="width: 100%; padding: 10px; text-align: left;">
@@ -294,6 +365,197 @@
         </p>
       </div>
     </div>
+    </div>
+  </section>
+
+  <div class="section-divider" style="height: 1px; margin-top: -20px; margin-bottom: -80px"></div>
+
+  <section id="projects" class="projects-page">
+    <section class="projects">
+      <h1 style = "margin-bottom: 0px">Projects</h1>
+    </section>
+    <div class="project-grid">
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="SplitMoE: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front match-logo">
+              <img src="afd_moe_icon.png" alt="SplitMoE icon">
+              <h2>SplitMoE</h2>
+              <div class="project-tags"><span class="project-tag">vLLM</span><span class="project-tag">Mixture of Experts</span><span class="project-tag">GPU Optimization</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back tall-back">
+              <h3>SplitMoE: Faster Mixture-of-Experts Serving</h3>
+              <ul>
+              <li><strong>Overview:</strong> A five-person project that speeds up large AI models by splitting attention and expert layers across separate GPUs.</li>
+              <li><strong>Problem:</strong> In vLLM&rsquo;s stock version of this setup, GPUs spend too much time waiting and passing data to each other.</li>
+              <li><strong>Optimizations:</strong> Sent data straight to the right GPU, combined processing steps, and used &ldquo;ping-pong&rdquo; scheduling to cut idle time.</li>
+              <li><strong>Results:</strong> Up to 93% higher throughput than the stock version, tested with DeepSeek-V2-Lite on four A100 GPUs.</li>
+              </ul>
+              <span class="repo-link repo-link-placeholder" aria-disabled="true" title="GitHub link coming soon"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</span>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="GigaCity: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front match-logo">
+              <img src="gigacity_icon.png" alt="GigaCity icon">
+              <h2>GigaCity</h2>
+              <div class="project-tags"><span class="project-tag">LLM Serving</span><span class="project-tag">KV Cache</span><span class="project-tag">Simulation</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back tall-back">
+              <h3>GigaCity: Smarter KV Caching for Traffic AI Agents</h3>
+              <ul>
+              <li><strong>Overview:</strong> Helps AI agents that monitor city traffic respond faster by deciding what the GPU should keep in memory.</li>
+              <li><strong>Cache Policy:</strong> Predicts what will be needed again, then keeps, offloads, preloads or drops each piece of cached data.</li>
+              <li><strong>Benchmark:</strong> Models New York City traffic using 234,000+ real NYPD dispatch events and city crash records.</li>
+              <li><strong>Results:</strong> In simulation, raised GPU cache hits by 7.5 to 11.1 points on real crash data, and moved 3.4 GB instead of 406 GB on the traffic benchmark.</li>
+              </ul>
+              <span class="repo-link repo-link-placeholder" aria-disabled="true" title="GitHub link coming soon"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</span>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="HubTrace: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front match-logo">
+              <img src="rna_hubness_icon.png" alt="HubTrace icon">
+              <h2>HubTrace</h2>
+              <div class="project-tags"><span class="project-tag">Graph Analysis</span><span class="project-tag">Single-Cell RNA</span><span class="project-tag">Clustering</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back tall-back">
+              <h3>HubTrace: Hubness Correction in Single-Cell Graphs</h3>
+              <ul>
+              <li><strong>Overview:</strong> A four-person research paper testing whether a common fix for single-cell RNA data actually helps group similar cells together.</li>
+              <li><strong>Problem:</strong> Some cells become &ldquo;hubs&rdquo; that show up as neighbors of too many others, which can distort the groups.</li>
+              <li><strong>Method:</strong> Adjusted the strength of the fix and traced every neighbor it swapped, across 12 benchmark datasets and 24 biological analyses.</li>
+              <li><strong>Results:</strong> The fix reduced hubs on every benchmark, but grouping got better on some datasets and worse on others.</li>
+              </ul>
+              <span class="repo-link repo-link-placeholder" aria-disabled="true" title="GitHub link coming soon"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</span>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="CookCraft: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front">
+              <img src="cookcraft_icon.png" alt="CookCraft app icon">
+              <h2>CookCraft</h2>
+              <div class="project-tags"><span class="project-tag">YOLOv5</span><span class="project-tag">NLP</span><span class="project-tag">Linear Regression</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back">
+              <h3>CookCraft: Recipes from Your Groceries</h3>
+              <ul>
+              <li><strong>Overview:</strong> An iPhone app that suggests recipes based on photos of the food you have.</li>
+              <li><strong>Ingredient Detection:</strong> Uses YOLOv5 to spot groceries in a photo and add them to a virtual pantry.</li>
+              <li><strong>Recipe Matching:</strong> Uses NLP and cosine similarity to rank recipes by your tastes and past choices.</li>
+              <li><strong>Learns Over Time:</strong> Updates the rankings with linear regression as you give feedback.</li>
+              </ul>
+              <a class="repo-link" href="https://github.com/aliceum7512/CookCraft" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="CookCraft on GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="BluBop: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front">
+              <img src="blubop_icon.png" alt="BluBop robot icon">
+              <h2>BluBop</h2>
+              <div class="project-tags"><span class="project-tag">C</span><span class="project-tag">ADC / PWM</span><span class="project-tag">Microcontroller</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back">
+              <h3>BluBop: Earthquake Detection Robot</h3>
+              <ul>
+              <li><strong>Overview:</strong> A joystick-controlled robot that stops when it feels an earthquake, and does a little dance if the shaking keeps going.</li>
+              <li><strong>Hardware:</strong> Connects a joystick, vibration sensor and servo motors to a single microcontroller.</li>
+              <li><strong>Software:</strong> Written in C with custom libraries, using ADC to read the sensors and PWM to drive the motors.</li>
+              <li><strong>Results:</strong> Stops within 250 ms of simulated shaking, with 95% detection accuracy in testing.</li>
+              </ul>
+              <a class="repo-link" href="https://github.coecis.cornell.edu/ece3140-sp2024/atu2-qh229-tc543" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="BluBop on GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="CosmoCat: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front match-logo">
+              <img src="interstellar_maze_icon.png" alt="CosmoCat icon">
+              <h2>CosmoCat</h2>
+              <div class="project-tags"><span class="project-tag">Shaders</span><span class="project-tag">Procedural Generation</span><span class="project-tag">Physics</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back">
+              <h3>CosmoCat: 3D Space Maze Game</h3>
+              <ul>
+              <li><strong>Overview:</strong> A 3D game where you guide a cat through a maze, collect gold tokens and find the hidden exit.</li>
+              <li><strong>Maze Generation:</strong> Builds the mazes with code and places the exit at random.</li>
+              <li><strong>Graphics:</strong> Uses multi-pass shaders for mirrored floors and a live overhead view of the maze.</li>
+              <li><strong>Gameplay:</strong> Includes smooth movement, physics-based jumping, and collision detection for walls and tokens.</li>
+              </ul>
+              <a class="repo-link" href="https://github.com/aliceum7512/CosmoCat" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="CosmoCat on GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="Sketchify: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front">
+              <img src="sketchify_icon.png" alt="Sketchify icon">
+              <h2>Sketchify</h2>
+              <div class="project-tags"><span class="project-tag">Segment Anything</span><span class="project-tag">OpenCV</span><span class="project-tag">VTracer</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back">
+              <h3>Sketchify: Photos to Coloring Pages with ML</h3>
+              <ul>
+              <li><strong>Overview:</strong> Turns any photo into a clean, printable coloring book page.</li>
+              <li><strong>Segmentation:</strong> Uses Meta&rsquo;s Segment Anything Model (SAM) to pick out the subject, with no extra training needed.</li>
+              <li><strong>Edge Detection:</strong> Combines Canny and TEED to find outlines, then uses OpenCV to remove noise and connect broken lines.</li>
+              <li><strong>Vector Output:</strong> Converts the lines to SVG with VTracer, so pages stay sharp at any size.</li>
+              </ul>
+              <a class="repo-link" href="https://github.com/CornellDataScience/sketchify" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Sketchify on GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="MathSearch: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front">
+              <img src="mathsearch_icon.png" alt="MathSearch icon">
+              <h2>MathSearch</h2>
+              <div class="project-tags"><span class="project-tag">YOLOv5</span><span class="project-tag">VGG-16</span><span class="project-tag">AWS S3</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back">
+              <h3>MathSearch: Equation Search for Research Papers</h3>
+              <ul>
+              <li><strong>Overview:</strong> Type an equation in LaTeX and find where it appears across research papers.</li>
+              <li><strong>Detection:</strong> Uses YOLOv5 to find equations in PDFs with 92% precision, then VGG-16 to score how closely they match.</li>
+              <li><strong>Full-Stack App:</strong> Built with React and Flask on AWS, with live LaTeX preview and multi-PDF upload.</li>
+              <li><strong>Results:</strong> Supports 5,000+ expressions across 100+ papers, with each match highlighted on the page.</li>
+              </ul>
+              <a class="repo-link" href="https://github.com/CornellDataScience/MathSearch" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="MathSearch on GitHub (opens in a new tab)"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</a>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="DoseWise: show details">
+          <div class="flip-inner">
+            <div class="flip-face flip-front centered-front match-logo">
+              <img src="dosage_ml_icon.png" alt="DoseWise icon">
+              <h2>DoseWise</h2>
+              <div class="project-tags"><span class="project-tag">All of Us</span><span class="project-tag">Logistic Regression</span><span class="project-tag">Deep Learning</span></div>
+              <p class="flip-hint">Click for details &#8635;</p>
+            </div>
+            <div class="flip-face flip-back match-back">
+              <h3>DoseWise: Predicting Medication Response with ML</h3>
+              <ul>
+              <li><strong>Overview:</strong> Predicts how patients respond to warfarin, statins and metformin, and compares results across demographic groups.</li>
+              <li><strong>Data:</strong> Built the pipeline for 25,000+ patient records from All of Us, with 40+ clinical, demographic and social factors.</li>
+              <li><strong>Models:</strong> Trained logistic regression and decision tree models, reaching 0.81&ndash;0.89 AUROC in cross-validation.</li>
+              <li><strong>Insights:</strong> Used SHAP to find the 12 factors that best predict how a patient responds.</li>
+              </ul>
+              <span class="repo-link repo-link-placeholder" aria-disabled="true" title="GitHub link coming soon"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub &#8599;</span>
+            </div>
+          </div>
+        </div>
+      </div>
   </section>
 
   <div class="section-divider" style="height: 1px; margin-top: -20px; margin-bottom: -80px"></div>
@@ -301,10 +563,10 @@
   <section id="skills" class="experience-page">
     <section class="experience">
       <h1>Skills</h1>
-      <div style="display: flex; justify-content: space-around; align-items: flex-start; flex-wrap: wrap; margin-top: 20px;">
+      <div style="display: flex; justify-content: space-around; align-items: flex-start; flex-wrap: wrap; margin-top: 50px;">
   
         <!-- Graph 1 -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 40px;">
+        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 40px; position: relative; left: -22px;">
           <h2 style="
           display: inline-block;
           background-color: #f0f0f0;
@@ -315,16 +577,16 @@
           color: #333;
           margin-bottom: 10px;
           text-align: center;
-          margin-left: -41%;
+          margin-left: 0;
           box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);">
           Programming Languages
         </h2>
 
-          <img src="programming_radar_graph.png" alt="Programming Radar Graph" style="max-width: 200%; height: auto; margin-right: 50%">
+          <img src="programming_radar_graph_transparent.png" alt="Programming Languages Radar Graph" style="height: 390px; width: 626px; max-width: none; margin: 0 -200px; flex: none;">
         </div>
   
         <!-- Graph 2 -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 200px; margin-right: -90px">
+        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 200px; margin-right: -90px; position: relative; left: -47px;">
           <h2 style="
           display: inline-block;
           background-color: #f0f0f0;
@@ -339,11 +601,11 @@
           box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);">
           Engineering Essentials
         </h2>
-          <img src="engineering_essentials.png" alt="Machine Learning Radar Graph" style="max-width: 200%; height: auto; margin-right: 50%">
+          <img src="engineering_essentials_transparent.png" alt="Engineering Essentials Radar Graph" style="height: 390px; width: 626px; max-width: none; margin: 0 -200px; flex: none; position: relative; left: -61px;">
         </div>
   
         <!-- Graph 3 -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 50%; transform: translateX(-50%); margin-top: 20 px; margin-top: 50px">
+        <div style="display: flex; flex-direction: column; align-items: center; width: 33%; margin-left: 50%; transform: translateX(-50%); margin-top: 50px; position: relative; left: -95px;">
           <h2 style="
           display: inline-block;
           background-color: #f0f0f0;
@@ -354,168 +616,167 @@
           color: #333;
           margin-bottom: 10px;
           text-align: center;
-          margin-left: -50%;
+          margin-left: 0;
           box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);">
-          Soft Skills
+          Machine Learning &amp; AI
         </h2>
-          <img src="soft_skills.png" alt="Web Development Radar Graph" style="max-width: 200%; height: auto; margin-right: 50%">
+          <img src="machine_learning_ai_transparent.png" alt="Machine Learning and AI Radar Graph" style="height: 390px; width: 626px; max-width: none; margin: 0 -200px; flex: none;">
+          <div class="honeycomb-wrap honeycomb-left">
+            <h2 class="honeycomb-title">Web &amp; Tools</h2>
+            <svg class="honeycomb" viewBox="0 0 224.2 342.0" role="img" aria-label="Web &amp; Tools: TypeScript, React, Node.js, Flask, SwiftUI, MCP, AWS, Docker, Linux, Git">
+              <g class="hex"><polygon points="148.5,24.0 148.5,66.0 112.1,87.0 75.7,66.0 75.7,24.0 112.1,3.0"/><text x="112.1" y="45.0">TypeScript</text></g>
+              <g class="hex"><polygon points="221.2,24.0 221.2,66.0 184.9,87.0 148.5,66.0 148.5,24.0 184.9,3.0"/><text x="184.9" y="45.0">React</text></g>
+              <g class="hex"><polygon points="112.1,87.0 112.1,129.0 75.7,150.0 39.4,129.0 39.4,87.0 75.7,66.0"/><text x="75.7" y="108.0">Node.js</text></g>
+              <g class="hex"><polygon points="184.9,87.0 184.9,129.0 148.5,150.0 112.1,129.0 112.1,87.0 148.5,66.0"/><text x="148.5" y="108.0">Flask</text></g>
+              <g class="hex"><polygon points="75.7,150.0 75.7,192.0 39.4,213.0 3.0,192.0 3.0,150.0 39.4,129.0"/><text x="39.4" y="171.0">SwiftUI</text></g>
+              <g class="hex"><polygon points="148.5,150.0 148.5,192.0 112.1,213.0 75.7,192.0 75.7,150.0 112.1,129.0"/><text x="112.1" y="171.0">MCP</text></g>
+              <g class="hex"><polygon points="112.1,213.0 112.1,255.0 75.7,276.0 39.4,255.0 39.4,213.0 75.7,192.0"/><text x="75.7" y="234.0">AWS</text></g>
+              <g class="hex"><polygon points="184.9,213.0 184.9,255.0 148.5,276.0 112.1,255.0 112.1,213.0 148.5,192.0"/><text x="148.5" y="234.0">Docker</text></g>
+              <g class="hex"><polygon points="148.5,276.0 148.5,318.0 112.1,339.0 75.7,318.0 75.7,276.0 112.1,255.0"/><text x="112.1" y="297.0">Linux</text></g>
+              <g class="hex"><polygon points="221.2,276.0 221.2,318.0 184.9,339.0 148.5,318.0 148.5,276.0 184.9,255.0"/><text x="184.9" y="297.0">Git</text></g>
+            </svg>
+          </div>
+          <div class="honeycomb-wrap honeycomb-right">
+            <h2 class="honeycomb-title">ML &amp; Data</h2>
+            <svg class="honeycomb" viewBox="0 0 224.2 342.0" role="img" aria-label="ML &amp; Data: scikit-learn, XGBoost, YOLOv5, SAM, SHAP, pandas, NumPy, SciPy, SQL, S3">
+              <g class="hex"><polygon points="75.7,24.0 75.7,66.0 39.4,87.0 3.0,66.0 3.0,24.0 39.4,3.0"/><text x="39.4" y="38.0">scikit-<tspan x="39.4" dy="14">learn</tspan></text></g>
+              <g class="hex"><polygon points="148.5,24.0 148.5,66.0 112.1,87.0 75.7,66.0 75.7,24.0 112.1,3.0"/><text x="112.1" y="45.0">XGBoost</text></g>
+              <g class="hex"><polygon points="112.1,87.0 112.1,129.0 75.7,150.0 39.4,129.0 39.4,87.0 75.7,66.0"/><text x="75.7" y="108.0">YOLOv5</text></g>
+              <g class="hex"><polygon points="184.9,87.0 184.9,129.0 148.5,150.0 112.1,129.0 112.1,87.0 148.5,66.0"/><text x="148.5" y="108.0">SAM</text></g>
+              <g class="hex"><polygon points="148.5,150.0 148.5,192.0 112.1,213.0 75.7,192.0 75.7,150.0 112.1,129.0"/><text x="112.1" y="171.0">SHAP</text></g>
+              <g class="hex"><polygon points="221.2,150.0 221.2,192.0 184.9,213.0 148.5,192.0 148.5,150.0 184.9,129.0"/><text x="184.9" y="171.0">pandas</text></g>
+              <g class="hex"><polygon points="112.1,213.0 112.1,255.0 75.7,276.0 39.4,255.0 39.4,213.0 75.7,192.0"/><text x="75.7" y="234.0">NumPy</text></g>
+              <g class="hex"><polygon points="184.9,213.0 184.9,255.0 148.5,276.0 112.1,255.0 112.1,213.0 148.5,192.0"/><text x="148.5" y="234.0">SciPy</text></g>
+              <g class="hex"><polygon points="75.7,276.0 75.7,318.0 39.4,339.0 3.0,318.0 3.0,276.0 39.4,255.0"/><text x="39.4" y="297.0">SQL</text></g>
+              <g class="hex"><polygon points="148.5,276.0 148.5,318.0 112.1,339.0 75.7,318.0 75.7,276.0 112.1,255.0"/><text x="112.1" y="297.0">S3</text></g>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
   </section>
   
     
-  <div class="section-divider" style="height: 1px; margin-top: 0px; margin-bottom: -80px"></div>
-
-  <section id="projects" class="projects-page">
-    <section class="projects">
-      <h1 style = "margin-bottom: 0px">Projects</h1>
-    </section>
-    <div class="carousel" style = "margin-bottom: -20px">
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 25px">CookCraft: AI Recipe Recommendation App</h2>
-        <ul style = "margin-left: 30px; margin-top: 35px; width: 400px">
-          <li><strong>YOLOv5 for Grocery Identification:</strong> Employs YOLOv5 to detect and label ingredients from images, enabling accurate virtual pantry creation.</li>
-          <li style = "margin-top: 5px"><strong>NLP for Recipe Personalization:</strong> Uses NLP with cosine similarity to rank recipes based on user preferences and past interactions.</li>
-          <li style = "margin-top: 5px"><strong>Adaptive Re-ranking with Machine Learning:</strong> Implements linear regression to refine recipe rankings dynamically through user feedback.</li>
-          <li style = "margin-top: 5px"><strong>Unified AI System:</strong> Integrates computer vision, NLP, and machine learning for efficient, personalized meal planning.</li>
-        </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="Cropped_Image.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 200px; height: 200px; margin-top: -140px; margin-right: -40px">
-        </div>
-      </div>
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 10px">BluBop: Earthquake Detection Robot</h2>
-        <ul style = "width: 455px; margin-left: 30px; margin-top: 25px">
-          <li><strong>Overview:</strong> BluBop, programmed in C, is a joystick-controlled robot that stops for vibrations, ensuring safety during earthquakes, and performs a "dance" after detecting repeated vibrations.</li>
-          <li><strong>Implementation:</strong> Uses ADC and PWM for joystick-driven motor control and vibration detection, with custom libraries and logic for precise signal handling.</li>
-          <li><strong>Hardware Integration:</strong> Features a joystick for directional input, a vibration sensor for safety triggers, and servo motors controlled via PWM, all powered through a single microcontroller board.</li>
-          <li><strong>Testing:</strong> Verified joystick, motor, and vibration functionality through physical trials and debugging of ADC/PWM configurations.</li>
-        </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="blubop.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 200px; height: 200px; margin-top: -140px; margin-right: -100px">
-        </div>
-      </div>
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 10px;">Interstellar Maze: Procedural Labyrinth and Dynamic Gameplay</h2>
-        <ul style = "width: 400px; margin-left: 40px; margin-top: 25px">
-          <li><strong>Maze Generation and Rendering:</strong> Procedurally generates mazes with dynamic textures like mirrored floors and overhead camera projections using multi-pass shaders.</li>
-          <li><strong>Player Movement and Interaction:</strong> Smooth movement, jumping with physics, and collision detection for walls and treasure tokens.</li>
-          <li><strong>Game Logic:</strong> Collectible gold tokens and a dynamic congratulatory message at the randomized exit upon completion.</li>
-          <li><strong>Collaborative Effort:</strong> Contributions include terrain generation, advanced rendering, collision detection, and game logic.</li>
-        </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="maze.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 200px; height: 200px; margin-top: -140px; margin-right: -50px">
-        </div>
-      </div>
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 10px;">Sketchify: ML Coloring Book</h2>
-        <ul style = "width: 400px; margin-left: 40px; margin-top: 25px">
-          <li><strong>Overview:</strong> Sketchify is an ML-powered system that converts images into coloring book pages using segmentation, edge detection, smoothing, and SVG conversion for infinite resolution.</li>
-          <li><strong>Advanced Segmentation:</strong> Uses Meta’s Segment Anything Model to isolate subjects from images without additional training.</li>
-          <li><strong>Edge Detection and Smoothing:</strong> Combines Canny and TEED detection with OpenCV techniques to refine edges by denoising and connecting contours.</li>
-          <li><strong>SVG Conversion:</strong> Employs VTracer to transform refined edges into smooth, scalable vector paths with infinite resolution.</li>
-      </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="bear.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 300px; height: 200px; margin-top: -140px; margin-right: -50px">
-        </div>
-      </div>
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 10px;">MathSearch</h2>
-        <ul style = "width: 420px; margin-left: 30px; margin-top: 25px">
-          <li>
-            <strong>Overview:</strong> MathSearch is a scalable search engine that finds and matches mathematical equations in academic papers using advanced machine learning techniques.
-          </li>
-          <li>
-              <strong>Core Features:</strong> Utilizes YOLOv5 for equation detection, VGG-16 for similarity scoring, and a user-friendly interface supporting live LaTeX queries and multi-PDF uploads.
-          </li>
-          <li>
-              <strong>Implementation:</strong> Leverages an S3-based queueing system, intermediaries for seamless integration, and bounding box visualizations to display detected equations on PDFs.
-          </li>
-          <li>
-              <strong>User Interaction:</strong> Provides an intuitive UI for uploading documents, rendering search results with bounding boxes, and navigating matched equations effortlessly.
-          </li>
-      </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -90px">
-          <img src="mathsearch.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 280px; height: 150px; margin-top: -140px; margin-right: -50px">
-        </div>
-      </div>
-      <div class="project" style="height: 450px; text-align: left">
-        <h2 style = "text-align: center; margin-top: 10px;">Utilizing Machine Learning to Analyze Demographic Trends in Dosage Specifications</h2>
-        <ul style = "width: 420px; margin-left: 30px; margin-top: 20px">
-          <li>
-            <strong>Overview:</strong> Machine learning system that analyzes how medication dosage patterns vary across demographic groups using All of Us biomedical and EHR data.
-          </li>
-          <li>
-              <strong>Core Features:</strong> Uses demographic attributes (age, sex, ancestry, comorbidities) and machine learning models to predict dosage patterns and reveal subgroup-specific disparities.
-          </li>
-          <li>
-              <strong>Implementation:</strong> Builds preprocessing pipelines and trains ML models (logistic regression, decision trees, deep learning) to analyze demographic factors influencing dosage patterns.
-          </li>
-          <li>
-              <strong>User Interaction:</strong> Displays visuals and top features for comparing dosage across groups.
-      </ul>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -90px">
-          <img src="ml_flowchart.png" alt="University Logo" class="item-image" style = "border-radius: 15px; width: 280px; height: 150px; margin-top: -170px; margin-right: -50px">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="section-divider" style="height: 1px; margin-top: 0px; margin-bottom: -80px"></div>
+  <div class="section-divider" style="height: 1px; margin-top: -32px; margin-bottom: -80px"></div>
 
   <section id="hobbies" class="hobbies-page">
     <section class="hobbies">
       <h1 style = "margin-top: 5px">Hobbies</h1>
-      <div class="item" style = "width: 250px; height: 430px; margin-top: 40px; margin-left: -30px">
-        <h3 style = "margin-left: 30px">Rock Climbing</h3>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="rockclimbing.jpg" alt="University Logo" class="item-image" style = "width: 150px; height: 200px; margin-top: 140px; margin-left: 27px;">
+      <div class="hobby-carousel">
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Rock Climbing</h3>
+        <div class="item-image-wrapper" style = "margin-top: 15px; align-self: center; flex: none">
+          <img src="rockclimbing.jpg" alt="Rock Climbing" class="item-image" style = "width: 137px; height: 180px; margin: 0;">
         </div>
-        <ul style = "text-align: left; margin-left: 10px;">
-          <li style = "margin-top: 5px">Supervisor at school rock climbing gym</li>
-          <li style = "margin-top: 5px">PE Instructor</li>
-          <li style = "margin-top: 5px">Climb 2 times a week</li>
-          <li style = "margin-top: 5px">Toprope and Lead Certified</li>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 8px;">
+          <li style = "margin-top: 5px">Climbing gym supervisor, 4 yrs</li>
+          <li style = "margin-top: 5px">Climbing PE instructor, 3 yrs</li>
+          <li style = "margin-top: 5px">Climb 3x a week</li>
+          <li style = "margin-top: 5px">Level: V6 boulder, 5.11b top-rope, 5.10d lead</li>
+          <li style = "margin-top: 5px">Top-rope &amp; lead certified</li>
         </ul>
+        </div>
       </div>
-      <div class="item" style = "width: 250px; height: 430px; margin-top: -430px; margin-left: 280px">
-        <h3 style = "margin-left: 62px">Dancing</h3>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="dance3.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; margin-top: 140px; margin-left: 5px;">
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Dancing</h3>
+        <div class="item-image-wrapper" style = "margin-top: 14px; align-self: center; flex: none">
+          <img src="dance3.png" alt="Dancing" class="item-image" style = "width: 180px; height: 180px; margin: 0; mix-blend-mode: multiply;">
         </div>
-        <ul style = "text-align: left; margin-left: 10px;">
-          <li style = "margin-top: 5px">School Dance Group: "LOKO"</li>
-          <li style = "margin-top: 5px">Danced for 3 Years</li>
-          <li style = "margin-top: 5px">Mainly Hip Hop</li>
-          <li style = "margin-top: 5px">Quick to pick up choreography</li>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 9px;">
+          <li style = "margin-top: 5px">Member of LOKO, a dance group at Cornell</li>
+          <li style = "margin-top: 5px">5+ years of dancing</li>
+          <li style = "margin-top: 5px">Favorite style is slow, groovy hip hop</li>
+          <li style = "margin-top: 5px">Quick to learn new choreo</li>
+          <li style = "margin-top: 5px">Love performing with my team</li>
         </ul>
+        </div>
       </div>
-      <div class="item" style = "width: 250px; height: 430px; margin-top: -430px; margin-left: 590px">
-        <h3 style = "margin-left: 53px">Ping Pong</h3>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="pingpong.jpg" alt="University Logo" class="item-image" style = "width: 240px; height: 190px; margin-top: 145px; margin-left: -17px;">
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Reading</h3>
+        <div class="item-image-wrapper" style = "margin-top: 15px; align-self: center; flex: none">
+          <img src="reading-hobby.png" alt="Reading" class="item-image" style = "width: 200px; height: 163px; margin: -9px 0 26px; mix-blend-mode: multiply;">
         </div>
-        <ul style = "text-align: left; margin-left: 10px;">
-          <li style = "margin-top: 5px">Played for 10 years</li>
-          <li style = "margin-top: 5px">School club team for one semester</li>
-          <li style = "margin-top: 5px">Play 2 times a week</li>
-          <li style = "margin-top: 5px">Nickname: "Chopper"</li>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 8px;">
+          <li style = "margin-top: 5px">Grew up on Keeper of the Lost Cities</li>
+          <li style = "margin-top: 5px">Currently reading: Fourth Wing series</li>
+          <li style = "margin-top: 5px">Fastest read: Educated</li>
+          <li style = "margin-top: 5px">Love fantasy with dragons and magic</li>
+          <li style = "margin-top: 5px">My calm place: the library</li>
         </ul>
+        </div>
       </div>
-      <div class="item" style = "width: 250px; height: 430px; margin-top: -430px; margin-left: 900px; margin-bottom: -50px">
-        <h3 style = "margin-left: 20px">Watching Movies</h3>
-        <div class="item-image-wrapper" style = "margin-right: -5px; margin-top: -120px">
-          <img src="movie.png" alt="University Logo" class="item-image" style = "width: 200px; height: 200px; margin-top: 145px; margin-left: 5px;">
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Watching Movies</h3>
+        <div class="item-image-wrapper" style = "margin-top: 11px; align-self: center; flex: none">
+          <img src="movie.png" alt="Watching Movies" class="item-image" style = "width: 180px; height: 180px; margin: 0; mix-blend-mode: multiply;">
         </div>
-        <ul style = "text-align: left; margin-left: 10px;">
-          <li style = "margin-top: 5px">Watched 1000+ Movies</li>
-          <li style = "margin-top: 5px">Rewatched all movies at least 3 times</li>
-          <li style = "margin-top: 5px">Current Favorite Movie & Genre: "Wild Robot" & Sci-Fi</li>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 12px;">
+          <li style = "margin-top: 5px">1,000+ movies and counting</li>
+          <li style = "margin-top: 5px">Happily rewatch favorites 3+ times</li>
+          <li style = "margin-top: 5px">Current favorite: Project Hail Mary</li>
+          <li style = "margin-top: 5px">Love sci-fi, action, and romance</li>
+          <li style = "margin-top: 5px">Always up for a movie night</li>
         </ul>
+        </div>
+      </div>
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Ping Pong</h3>
+        <div class="item-image-wrapper" style = "margin-top: 15px; align-self: center; flex: none">
+          <img src="pingpong.jpg" alt="Ping Pong" class="item-image" style = "width: 210px; height: 150px; margin: 15px 0 15px; mix-blend-mode: multiply;">
+        </div>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 8px;">
+          <li style = "margin-top: 5px">10+ years of playing ping pong</li>
+          <li style = "margin-top: 5px">Played a semester on my school's club team</li>
+          <li style = "margin-top: 5px">On the table twice a week</li>
+          <li style = "margin-top: 5px">Known as "Chopper"</li>
+          <li style = "margin-top: 5px">Always up for a friendly match</li>
+        </ul>
+        </div>
+      </div>
+      <div class="hobby-slide">
+        <div class="item" style = "width: 320px; height: 458px; margin: 0 auto">
+        <h3 style = "align-self: center">Running</h3>
+        <div class="item-image-wrapper" style = "margin-top: 15px; align-self: center; flex: none">
+          <img src="running.png" alt="Running" class="item-image" style = "width: 160px; height: 160px; margin: 10px 0; mix-blend-mode: multiply;">
+        </div>
+        <ul style = "text-align: left; margin-left: 10px; margin-top: 8px;">
+          <li style = "margin-top: 5px">Training for a half marathon</li>
+          <li style = "margin-top: 5px">Afternoon runner</li>
+          <li style = "margin-top: 5px">25 miles a week</li>
+          <li style = "margin-top: 5px">Big fan of carb loading</li>
+          <li style = "margin-top: 5px">Always down for run selfies</li>
+          <li style = "margin-top: 5px">Same route till I'm sick of it</li>
+        </ul>
+        </div>
+      </div>
       </div>
     </section>
   </section>
+
+  <div class="section-divider" style="height: 1px; margin-top: -65px; margin-bottom: -75px"></div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-page">
+    <section class="contact">
+      <h1>Contact</h1>
+      <p class="contact-lead">Let&rsquo;s chat! I&rsquo;m always happy to talk tech, trade movie recs, or play a round of ping pong~</p>
+      <div class="contact-links">
+        <a class="contact-link copy-email" href="mailto:aliceum7512@gmail.com" data-email="aliceum7512@gmail.com" aria-label="Copy email address aliceum7512@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="contact-label">Email</span><span class="email-bubble" aria-hidden="true">aliceum7512@gmail.com</span></a><span class="sr-only" aria-live="polite" id="copy-status"></span>
+        <a class="contact-link" href="https://www.linkedin.com/in/alice-um/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        <a class="contact-link" href="https://github.com/aliceum7512" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+        <span class="contact-link contact-link-placeholder" aria-disabled="true" title="Coming soon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 2.5V7h4.5M9 12h6M9 15.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>R&eacute;sum&eacute;</span>
+      </div>
+    </section>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; Alice Um 2024. All Rights Reserved.</p>
+  </footer>
 
 
 <!-- Include jQuery -->
@@ -525,17 +786,291 @@
 
 <script>
   $(document).ready(function(){
-    $('.carousel').slick({
+    $('.hobby-carousel').slick({
       dots: true,
       infinite: true,
       speed: 500,
-      slidesToShow: 1,
-      adaptiveHeight: true,
+      slidesToShow: 3,
+      slidesToScroll: 3,
       arrows: true,
-      prevArrow: '<button type="button" class="slick-prev" style = "left: -65px"><span>&lt;</span></button>',
-      nextArrow: '<button type="button" class="slick-next"><span>&gt;</span></button>'
+      prevArrow: '<button type="button" class="slick-prev hobby-arrow" aria-label="Previous hobbies"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>',
+      nextArrow: '<button type="button" class="slick-next hobby-arrow" aria-label="Next hobbies"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>',
+      responsive: [
+        { breakpoint: 900, settings: { slidesToShow: 2, slidesToScroll: 2 } },
+        { breakpoint: 600, settings: { slidesToShow: 1, slidesToScroll: 1 } }
+      ]
     });
   });
+
+  // "START BROWSING": slowly auto-scroll through the whole page to the bottom.
+  // Stops as soon as the visitor scrolls (wheel, touch, keys) or clicks.
+  (function () {
+    var SPEED = 130;        // pixels per second
+    var RAMP = 800;         // ms to ease up to full speed
+    var running = false;
+    var stopEvents = ['wheel', 'touchstart', 'keydown', 'mousedown'];
+
+    function stop() {
+      running = false;
+      stopEvents.forEach(function (ev) { window.removeEventListener(ev, stop); });
+    }
+
+    document.querySelector('.start-browsing').addEventListener('click', function (e) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      e.preventDefault();
+      if (running) return;
+      running = true;
+      stopEvents.forEach(function (ev) { window.addEventListener(ev, stop, { passive: true }); });
+      var pos = window.scrollY;
+      var startTime = null, last = null;
+      function step(now) {
+        if (!running) return;
+        if (startTime === null) { startTime = last = now; }
+        var ramp = Math.min((now - startTime) / RAMP, 1);
+        pos += SPEED * ramp * (now - last) / 1000;
+        last = now;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (pos >= max) { window.scrollTo({ top: max, behavior: 'instant' }); stop(); return; }
+        window.scrollTo({ top: pos, behavior: 'instant' });
+        requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  })();
+  // Contact "Email" button: copy the address and briefly show "Copied!".
+  // If copying isn't possible, fall back to the normal mailto link.
+  (function () {
+    var btn = document.querySelector('.copy-email');
+    if (!btn) return;
+    var label = btn.querySelector('.contact-label');
+    var status = document.getElementById('copy-status');
+    var timer = null;
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function showCopied() {
+      label.textContent = 'Copied!';
+      btn.classList.add('copied');
+      if (status) status.textContent = 'Email address copied to clipboard';
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        label.textContent = 'Email';
+        btn.classList.remove('copied');
+        if (status) status.textContent = '';
+      }, 2000);
+    }
+    btn.addEventListener('click', function (e) {
+      var email = btn.getAttribute('data-email');
+      if (navigator.clipboard && window.isSecureContext) {
+        e.preventDefault();
+        navigator.clipboard.writeText(email).then(showCopied, function () {
+          if (legacyCopy(email)) showCopied(); else window.location.href = btn.href;
+        });
+      } else if (legacyCopy(email)) {
+        e.preventDefault();
+        showCopied();
+      }
+      // otherwise let the mailto link open the email app
+    });
+  })();
+  // Underline the nav link for the section currently on screen.
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+    var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    var header = document.querySelector('.header');
+    var ticking = false;
+
+    function update() {
+      ticking = false;
+      var line = header.offsetHeight + window.innerHeight * 0.3;
+      var current = 0;
+      sections.forEach(function (sec, i) {
+        if (sec && sec.getBoundingClientRect().top <= line) current = i;
+      });
+      // At the very bottom, the last section is the one being viewed.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sections.length - 1;
+      }
+      links.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+    }
+
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+  // Project cards: click (or Enter/Space) to flip between summary and details.
+  // A flipped card turns back to the front 20s after the mouse leaves it
+  // (paused while hovered), or as soon as it scrolls out of view.
+  var AUTO_FLIP_BACK_MS = 20000;
+  function flipBackOffscreen() {
+    document.querySelectorAll('.flip-card.flipped').forEach(function (c) {
+      var r = c.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) c._setFlipped(false);
+    });
+  }
+  window.addEventListener('scroll', flipBackOffscreen, { passive: true });
+  document.querySelectorAll('.flip-card:not(.is-placeholder)').forEach(function (card) {
+    var timer = null, hovering = false;
+    function clearTimer() { if (timer) { clearTimeout(timer); timer = null; } }
+    function startTimer() {
+      clearTimer();
+      if (card.classList.contains('flipped') && !hovering) {
+        timer = setTimeout(function () { setFlipped(false); }, AUTO_FLIP_BACK_MS);
+      }
+    }
+    function setFlipped(on) {
+      card.classList.toggle('flipped', on);
+      card.setAttribute('aria-pressed', on ? 'true' : 'false');
+      // GitHub links on the back are only reachable by Tab while the back is showing
+      card.querySelectorAll('a.repo-link').forEach(function (a) { a.tabIndex = on ? 0 : -1; });
+      if (on) startTimer(); else clearTimer();
+    }
+    card._setFlipped = setFlipped;
+    function flip() { setFlipped(!card.classList.contains('flipped')); }
+    card.addEventListener('click', flip);
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
+    });
+    // Clicking (or pressing Enter on) a GitHub link opens it without flipping the card
+    card.querySelectorAll('.repo-link').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.stopPropagation(); });
+      a.addEventListener('keydown', function (e) { e.stopPropagation(); });
+    });
+    card.addEventListener('mouseenter', function () { hovering = true; clearTimer(); });
+    card.addEventListener('mouseleave', function () { hovering = false; startTimer(); });
+  });
+  // Drifting sakura petals in the background (behind all content).
+  (function () {
+    var canvas = document.getElementById('sakura');
+    if (!canvas || !canvas.getContext) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var ctx = canvas.getContext('2d');
+    var COLORS = ['#f7c6d0', '#f4b6c2', '#fad4dc', '#efa9b8', '#fbe0e6'];
+    var petals = [], w = 0, h = 0, dpr = 1, wind = 0, t = 0;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var target = w < 700 ? 7 : 13;
+      while (petals.length < target) petals.push(make(true));
+      petals.length = target;
+    }
+
+    function make(anywhere) {
+      return {
+        x: Math.random() * w,
+        y: anywhere ? Math.random() * h : -20,
+        size: 7 + Math.random() * 7,
+        speed: 0.25 + Math.random() * 0.4,
+        sway: Math.random() * Math.PI * 2,
+        swaySpeed: 0.008 + Math.random() * 0.012,
+        rot: Math.random() * Math.PI * 2,
+        rotSpeed: (Math.random() - 0.5) * 0.03,
+        flip: Math.random() * Math.PI * 2,
+        flipSpeed: 0.01 + Math.random() * 0.02,
+        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+        alpha: 0.35 + Math.random() * 0.25,
+        vx: 0,
+        vy: 0
+      };
+    }
+
+    function drawPetal(p) {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.scale(1, 0.35 + 0.65 * Math.abs(Math.cos(p.flip)));
+      ctx.globalAlpha = p.alpha;
+      ctx.fillStyle = p.color;
+      var s = p.size;
+      ctx.beginPath();
+      ctx.moveTo(0, -s);
+      ctx.bezierCurveTo(s * 0.9, -s * 0.6, s * 0.7, s * 0.6, 0, s);
+      ctx.bezierCurveTo(-s * 0.7, s * 0.6, -s * 0.9, -s * 0.6, 0, -s);
+      ctx.fill();
+      // small notch at the tip, like a real cherry blossom petal
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.beginPath();
+      ctx.arc(0, -s * 1.05, s * 0.22, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // Breeze: petals near the cursor get gently pushed away, more so when the mouse moves fast.
+    var mouse = { x: -9999, y: -9999, speed: 0, active: false };
+    var BREEZE_RADIUS = 130;
+    window.addEventListener('mousemove', function (e) {
+      if (mouse.active) {
+        var dx = e.clientX - mouse.x, dy = e.clientY - mouse.y;
+        mouse.speed = Math.min(mouse.speed + Math.sqrt(dx * dx + dy * dy) * 0.15, 12);
+      }
+      mouse.x = e.clientX; mouse.y = e.clientY; mouse.active = true;
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { mouse.active = false; mouse.x = mouse.y = -9999; });
+
+    // Full petals in the Home section; a lighter trickle through the rest of the page.
+    var home = document.getElementById('home');
+    function visibility() {
+      var hh = home ? home.offsetHeight : h;
+      var start = hh * 0.4, end = hh * 0.9;
+      var v = 1 - (window.scrollY - start) / (end - start);
+      return Math.max(0, Math.min(1, v));
+    }
+
+    function frame() {
+      t += 1;
+      wind = 0.6 + Math.sin(t * 0.003) * 0.5;   // gentle gusts
+      ctx.clearRect(0, 0, w, h);
+      var vis = visibility();
+      canvas.style.opacity = 0.6 + 0.4 * vis;
+      var shown = Math.round(petals.length * (0.45 + 0.55 * vis));
+      for (var i = 0; i < petals.length; i++) {
+        var p = petals[i];
+        if (i >= shown) { continue; }
+        if (mouse.active) {
+          var mx = p.x - mouse.x, my = p.y - mouse.y;
+          var d = Math.sqrt(mx * mx + my * my);
+          if (d < BREEZE_RADIUS && d > 0.1) {
+            var push = (1 - d / BREEZE_RADIUS) * (0.12 + mouse.speed * 0.05);
+            p.vx += (mx / d) * push;
+            p.vy += (my / d) * push;
+          }
+        }
+        p.vx *= 0.95; p.vy *= 0.95;
+        p.sway += p.swaySpeed;
+        p.x += wind * p.speed + Math.sin(p.sway) * 0.6 + p.vx;
+        p.y += p.speed + p.vy;
+        p.rot += p.rotSpeed + (Math.abs(p.vx) + Math.abs(p.vy)) * 0.015;
+        p.flip += p.flipSpeed;
+        if (p.y > h + 20 || p.x > w + 30 || p.x < -60 || p.y < -60) {
+          petals[i] = make(false);
+          if (Math.random() < 0.4) { petals[i].x = -20; petals[i].y = Math.random() * h * 0.7; }
+        }
+        drawPetal(p);
+      }
+      mouse.speed *= 0.9;
+      requestAnimationFrame(frame);
+    }
+
+    window.addEventListener('resize', resize);
+    resize();
+    requestAnimationFrame(frame);
+  })();
 </script>
 </body>
 </html>
