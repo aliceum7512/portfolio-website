@@ -1253,18 +1253,18 @@ body {
   align-items: center;
   gap: 8px;
   padding: 10px 20px;
-  border: 1.5px solid #dea5a4;
+  border: 1.5px solid #cf8f8e;
   border-radius: 999px;
   font-family: Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace;
   font-size: 0.9rem;
-  color: #a86463;
+  color: #93504f;
   text-decoration: none;
   background-color: #ffffff;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 .contact-link:hover,
 .contact-link:focus-visible {
-  background-color: #dea5a4;
+  background-color: #cf8f8e;
   color: #ffffff;
   outline: none;
 }
@@ -1272,7 +1272,7 @@ body {
 .contact-link-placeholder:hover {
   opacity: 0.45;
   background-color: #ffffff;
-  color: #a86463;
+  color: #93504f;
   cursor: default;
 }
 
@@ -1303,7 +1303,7 @@ button, button *,
   text-align: center;
 }
 .copy-email.copied {
-  background-color: #dea5a4;
+  background-color: #cf8f8e;
   color: #ffffff;
 }
 .sr-only {
